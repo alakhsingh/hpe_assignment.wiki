@@ -33,7 +33,7 @@
 * * execute `npm install`
 * * execute `npm start` for Linux PC.
 * * execute `npm start-pc` for windows PC.
-* ## If you have any confusion, please follow this `https://drive.google.com/open?id=10Zw5mCHf2d29iQXgBC1oFvnQKnd8RFkL`
+* ### If you have any confusion, please follow this `https://drive.google.com/open?id=10Zw5mCHf2d29iQXgBC1oFvnQKnd8RFkL`
 There are 2 important vidoes, setup1.mov and setup2.mov will help you set up the project.
 
 ## How to run
