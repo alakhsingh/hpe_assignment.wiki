@@ -59,7 +59,11 @@
 * Update the filemain.txt file and make sure those paths are accessible or you can add the files in the same directory as the python script and add just the file names.
 * Make sure you have the files added in filemain.txt in the same path.
 
-## Assumed
+## Unit Test
+* I have written a function in which I am going through each file and checking each line, one by one and count the words in it.
+* `python3 thread.py test` will invoke the function and will display failed or passed status for all words and in the end will display the total failed and passed test cases.
+
+## Assumption
 * Input data is a file named `filemain.txt` which has the path of all the files which needs to be parsed for words.
 * Each test input file has 7000 to 20000 lines in it. 
 * The input files are Harry Potter books part 1 to 6.
