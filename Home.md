@@ -30,7 +30,8 @@
 * Open another terminal/command prompt and navigate to hpe_ui
 * * ### React.js
 * * execute `npm install`
-* * execute `npm start` -> this will ask for a port change, press 'y'.
+* * execute `npm start` for Linux PC.
+* * execute `npm start-pc` for windows PC.
 
 ## How to run
 * * ### Web UI
