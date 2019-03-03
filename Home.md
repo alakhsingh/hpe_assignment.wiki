@@ -71,6 +71,10 @@
 * The most occurred server crash was when python is not installed correctly.
 * The server needs `python3` keyword for running the python script.
 
+## File generator
+* I have written a file generator with name `fileGenerator.py`.
+* If you open this file, you can see 2 key variables, num_files and num_words. num_files denotes the number of files to be created and num_words denotes the number of words per file. All the files are created in the same directory.
+
 ## Usual Errors
 * If python3 is not found, the script will crash
 * If the file path is not found then it will return null output.
