@@ -4,7 +4,7 @@
 * Node.js must be installed. It can be downloaded from `https://nodejs.org/en/download/`
 
 ## Working
-* There 3 parts of this project.
+* There are 3 parts of this project.
 * * ### Python
 * * File: thread.py
 * * The python script takes in filemain.txt parses it and then starts each thread for each file in it. The threads will run concurrently and update the count of the words in a global dictionary and also the count from the respective file.
@@ -12,6 +12,7 @@
 * * * output.txt -> This will have all the data i.e. word count from all the files, metadata etc.
 * * * output_100.txt -> This will have the top 100 most frequently occurred words from the file. 
 * * * search.txt -> This file will be updated every time the user searches for a word.
+* * * Make sure, `python3` keyword triggers python3.x. If you have python3.x version but is triggered using python, then go to hpe/hpe_assignments/hpe/index.js `python3` keyword is used in 2 places, replace those with `python`
 * * ### Node.js
 * * This is the backend server for the application. 
 * * API call commands: `http://localhost:3000/` -> (GET request)This API call will return the count of all the words and count of the word in each file as a JSON object.
