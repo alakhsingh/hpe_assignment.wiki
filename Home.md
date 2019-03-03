@@ -24,11 +24,11 @@
 ## Installation Procedure
 * Create a folder `hpe`.
 * Navigate inside hpe and execute `git clone git@github.com:alakhsingh/hpe_assignment.git`
-* Navigate into hpe
+* Navigate into hpe_assignment/hpe
 * * ### Node.js
 * * execute `npm install`
 * * execute `node index.js`
-* Open another terminal/command prompt and navigate to hpe_ui
+* Open another terminal/command prompt and navigate to hpe_assignment/hpe_ui
 * * ### React.js
 * * execute `npm install`
 * * execute `npm start` for Linux PC.
