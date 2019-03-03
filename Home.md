@@ -57,8 +57,8 @@
                         `{'count': 2613, 'file': 'file6.txt'},`<br>
                         `{'count': 2929, 'file': 'file4.txt'},`<br>
                         `{'count': 3491, 'file': 'file5.txt'}],`<br>
-           `'total_count': 13567,<br>`
-           `'word': 'Harry'}],<br>`
+           `'total_count': 13567,`<br>
+           `'word': 'Harry'}],`<br>
  `'type': 'success'}`
 
 ## Instructions to run with a different input
