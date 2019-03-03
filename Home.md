@@ -21,7 +21,7 @@
 * * * search.txt -> This file will be updated every time the user searches for a word.
 * * ### Node.js
 * * This is the backend server for the application. 
-* * API call commands: `http://localhost:3000/` -> (GET request)This API call will return the count of all the words and count of word in each file as a JSON object.
+* * API call commands: `http://localhost:3000/` -> (GET request)This API call will return the count of all the words and count of the word in each file as a JSON object.
 * * API call commands: `http://localhost:3000/search` -> (POST request) This API call requires a body `data = { search_item: this.state.search };` will return the count of the word requested.
 * * ### React.js
 * * This is a basic web UI where the user if searched blank will return top 100 most frequently occurring words.
@@ -42,13 +42,24 @@
 ## How to run
 * * ### Web UI
 * * Goto http://localhost:3001
-* * Press search without any input. This will return the top 100 most frequently occuring words and their details.
+* * Press search without any input. This will return the top 100 most frequently occurring words and their details.
 * * Type any word to search the details of that specific word. If the word is not present in the input files, then it will result in displaying an error message.
 
 * * ### Python
 * * Goto terminal/command prompt.
 * * command to run from terminal or cli = `python3 thread.py null` this command will display the count of all the words from all the files, their count in the respective file.
 * * command to run from terminal or cli = `python3 thread.py <word>` this command will display the count of that specific word and the count of that word in each file. P.S replace <word> with any other word in harry potter series.
+* * Example output
+`(venv) alakh:hpe AlakhSingh$ python thread.py Harry`<br>
+`{'data': [{'in_files': [{'count': 1503, 'file': 'file2.txt'},`<br>
+                        `{'count': 1818, 'file': 'file3.txt'},`<br>
+                        `{'count': 1213, 'file': 'file1.txt'},`<br>
+                        `{'count': 2613, 'file': 'file6.txt'},`<br>
+                        `{'count': 2929, 'file': 'file4.txt'},`<br>
+                        `{'count': 3491, 'file': 'file5.txt'}],`<br>
+           `'total_count': 13567,<br>`
+           `'word': 'Harry'}],<br>`
+ `'type': 'success'}`
 
 ## Instructions to run with a different input
 * Make sure, you delete output.txt, output_100.txt
@@ -57,7 +68,7 @@
 
 ## Usual Errors
 * If python3 is not found, the script will crash
-* If file path is not found then it will return null output.
+* If the file path is not found then it will return null output.
 
 
 
